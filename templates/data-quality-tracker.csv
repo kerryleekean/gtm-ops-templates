@@ -1,0 +1,4 @@
+issue_id,date_found,table_or_workflow,field,issue_type,severity,rows_affected,owner,status,resolution,date_closed
+DQ-001,2026-01-05,prod_example_leads_enrich_v1,enr_employee_count,missing_value,medium,120,unassigned,open,,
+DQ-002,2026-01-06,prod_example_leads_intake_v1,src_email,duplicate,high,35,unassigned,open,,
+DQ-003,2026-01-08,prod_example_people_export_v1,out_phone,bad_format,low,18,unassigned,closed,Added E.164 normalisation step,2026-01-10
